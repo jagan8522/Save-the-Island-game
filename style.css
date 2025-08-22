@@ -1,0 +1,74 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: white;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 100vh; 
+    text-align: center;
+
+
+    background: linear-gradient(-45deg, #6a11cb, #2575fc, #ff6a00, #f80759);
+    background-size: 400% 400%;
+    animation: gradientBG 10s ease infinite;
+}
+
+
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.4);
+}
+
+
+.container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+#image {
+    width: 50%;
+    max-width: 600px; 
+    border: 5px solid white;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.5);
+    transition: transform 0.3s ease-in-out;
+}
+
+#image:hover {
+    transform: scale(1.05);
+}
+
+
+
+.animated-button {
+    padding: 10px 20px;
+    font-size: 1rem;
+    background: #ff9800;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    box-shadow: 0px 3px 8px rgba(0,0,0,0.3);
+    
+}
+.animated-button:hover {
+    background: #ff5722;
+    transform: scale(1.1);
+}
